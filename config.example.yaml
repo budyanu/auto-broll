@@ -1,0 +1,8 @@
+anthropic_api_key: ""          # або змінна середовища ANTHROPIC_API_KEY
+model: claude-sonnet-5-5
+whisper_model: large-v3
+language: auto                 # auto | ru | uk
+density: aggressive            # rare | medium | aggressive
+fallback_folder: загальне
+hook_hold: 1.5                 # секунд голови на початку
+outro_hold: 1.5                # секунд голови в кінці
